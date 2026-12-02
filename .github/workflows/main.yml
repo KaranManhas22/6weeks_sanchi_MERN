@@ -19,7 +19,7 @@ jobs:
         with:
           host: ${{ secrets.IP }}
           username: ${{ secrets.USERNAME }}
-          key: ${{ secrets.PEM }}
+          password: ${{ secrets.PEM }}
 
           script: |
             cd  /home/ubuntu/6weeks_sanchi_MERN
